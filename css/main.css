@@ -1,0 +1,656 @@
+/* inter-100 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100;
+  src: url("../fonts/inter-v20-latin-100.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-100italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 100;
+  src: url("../fonts/inter-v20-latin-100italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-200 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 200;
+  src: url("../fonts/inter-v20-latin-200.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-200italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 200;
+  src: url("../fonts/inter-v20-latin-200italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 300;
+  src: url("../fonts/inter-v20-latin-300.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-300italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 300;
+  src: url("../fonts/inter-v20-latin-300italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/inter-v20-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 400;
+  src: url("../fonts/inter-v20-latin-italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/inter-v20-latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-500italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 500;
+  src: url("../fonts/inter-v20-latin-500italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/inter-v20-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-600italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 600;
+  src: url("../fonts/inter-v20-latin-600italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/inter-v20-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-700italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 700;
+  src: url("../fonts/inter-v20-latin-700italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 800;
+  src: url("../fonts/inter-v20-latin-800.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-800italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 800;
+  src: url("../fonts/inter-v20-latin-800italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 900;
+  src: url("../fonts/inter-v20-latin-900.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-900italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 900;
+  src: url("../fonts/inter-v20-latin-900italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  background-color: #f5f5f5;
+  font-family: "Inter";
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+  padding: 20px;
+  margin: auto;
+}
+
+.auth-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.parent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow: visible;
+  position: relative;
+}
+
+.login-rester {
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-about {
+  background: linear-gradient(135deg, #009688 0%, #00796b 100%);
+  min-height: 400px;
+  border-radius: 20px;
+  padding-top: 100px;
+  padding-left: 95px;
+  padding-right: 95px;
+  padding-bottom: 54px;
+}
+.login-about img {
+  width: 100%;
+  max-width: 545px;
+  margin-bottom: 80px;
+}
+.login-about p {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 50px;
+  letter-spacing: 5%;
+  text-align: center;
+  color: white;
+}
+
+.MUAMALAT {
+  display: flex;
+  align-items: center;
+  margin-bottom: 105px;
+  justify-content: space-between;
+}
+
+.img-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.img-name img {
+  width: 40px;
+  height: 40px;
+}
+
+.img-name h5 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #009688;
+}
+
+.question {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.question p {
+  font-weight: 400;
+  font-size: 20px;
+  color: #888;
+  text-transform: uppercase;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.question h4 {
+  font-size: 30px;
+  color: #009688;
+  font-weight: 700;
+
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.get-started-title {
+  font-size: 50px;
+  font-weight: 700;
+
+  color: #1a1a1a;
+  margin-bottom: 40px;
+}
+
+.input {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.form-group input {
+  width: 100%;
+  max-width: 454px;
+  padding: 12px 14px;
+  border: 1px solid #e0e0e0;
+  font-size: 14px;
+  color: #333;
+  border-radius: 10px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #009688;
+}
+
+.form-group input::placeholder {
+  color: #aaa;
+}
+
+.btn-sign {
+  width: 100%;
+  max-width: 454px;
+  padding: 14px 20px;
+  background-color: #009688;
+  color: white;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 0;
+  cursor: pointer;
+  margin-top: 8px;
+  border-radius: 10px;
+}
+
+.btn-sign:hover {
+  background-color: #00796b;
+}
+
+.create-account {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 50px;
+}
+.create-account p {
+  color: #8f8f8f;
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 100%;
+}
+
+.create-account a {
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 100%;
+  color: #009688;
+
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.create-account a:hover {
+  color: #00796b;
+}
+
+.user-img {
+  position: absolute;
+  top: 40px;
+  left: 50%;
+
+  transform: translateX(-50%);
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: white;
+  padding: 3px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+}
+
+.user-img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+@media (max-width: 1050px) {
+  .create-account p {
+    font-size: 20px;
+  }
+  .create-account a {
+    font-size: 20px;
+  }
+}
+@media (max-width: 900px) {
+  .container {
+    padding: 15px;
+  }
+
+  .auth-section {
+    padding: 15px;
+  }
+
+  .login-rester {
+    padding: 50px 30px;
+  }
+
+  .login-about {
+    min-height: 350px;
+    padding-top: 80px;
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-bottom: 40px;
+  }
+
+  .login-about img {
+    max-width: 400px;
+    margin-bottom: 60px;
+  }
+
+  .login-about p {
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 40px;
+    letter-spacing: 5%;
+    text-align: center;
+    color: white;
+  }
+
+  .MUAMALAT {
+    margin-bottom: 80px;
+  }
+
+  .get-started-title {
+    font-size: 40px;
+    margin-bottom: 30px;
+  }
+
+  .question h4 {
+    font-size: 20px;
+  }
+
+  .question p {
+    font-size: 15px;
+  }
+
+  .img-name h5 {
+    font-size: 15px;
+  }
+
+  .img-name img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .form-group input {
+    max-width: 380px;
+    padding: 11px 12px;
+    font-size: 13px;
+  }
+
+  .btn-sign {
+    max-width: 380px;
+    padding: 13px 18px;
+    font-size: 14px;
+  }
+  .create-account p {
+    font-size: 15px;
+  }
+  .create-account a {
+    font-size: 15px;
+  }
+
+  .user-img {
+    width: 65px;
+    height: 65px;
+    top: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .parent {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-section {
+    padding: 20px;
+  }
+
+  .container {
+    padding: 10px;
+  }
+
+  .login-rester {
+    padding: 40px 24px;
+  }
+
+  .login-about {
+    min-height: 300px;
+    padding-top: 60px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+    border-radius: 15px;
+  }
+
+  .login-about img {
+    max-width: 400px;
+    margin-bottom: 40px;
+  }
+
+  .login-about p {
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: 3%;
+  }
+
+  .MUAMALAT {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 60px;
+  }
+
+  .get-started-title {
+    font-size: 36px;
+    margin-bottom: 30px;
+  }
+
+  .question h4 {
+    font-size: 20px;
+  }
+
+  .question p {
+    font-size: 14px;
+  }
+
+  .img-name h5 {
+    font-size: 18px;
+  }
+
+  .form-group input {
+    max-width: 100%;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .btn-sign {
+    max-width: 100%;
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
+  .user-img {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 5px;
+  }
+
+  .login-rester {
+    padding: 30px 16px;
+  }
+
+  .login-about {
+    min-height: 250px;
+    padding-top: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+  }
+
+  .login-about img {
+    max-width: 300px;
+    margin-bottom: 30px;
+  }
+
+  .login-about p {
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 2%;
+  }
+
+  .MUAMALAT {
+    margin-bottom: 40px;
+  }
+
+  .img-name {
+    gap: 8px;
+  }
+
+  .img-name img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .img-name h5 {
+    font-size: 14px;
+  }
+
+  .question {
+    gap: 2px;
+  }
+
+  .question p {
+    font-size: 11px;
+  }
+
+  .question h4 {
+    font-size: 16px;
+  }
+
+  .get-started-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  .input {
+    gap: 16px;
+    margin-bottom: 15px;
+  }
+
+  .form-group input {
+    padding: 10px 10px;
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .btn-sign {
+    padding: 11px 14px;
+    font-size: 13px;
+    margin-top: 6px;
+  }
+
+  .user-img {
+    width: 50px;
+    height: 50px;
+    top: 15px;
+  }
+}
+
+@media (max-width: 360px) {
+  .login-rester {
+    padding: 20px 12px;
+  }
+
+  .login-about {
+    min-height: 200px;
+    padding: 30px 15px;
+  }
+
+  .get-started-title {
+    font-size: 24px;
+  }
+
+  .img-name h5 {
+    font-size: 12px;
+  }
+
+  .question p {
+    font-size: 10px;
+  }
+
+  .question h4 {
+    font-size: 14px;
+  }
+
+  .user-img {
+    width: 45px;
+    height: 45px;
+  }
+}
